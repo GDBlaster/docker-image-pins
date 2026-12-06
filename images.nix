@@ -10,11 +10,11 @@
   };
   "ghcr.io/advplyr/audiobookshelf" = {
     "edge" =
-      "ghcr.io/advplyr/audiobookshelf@sha256:5041172195ab4141ec4e439f8e3054d0cb02355e0ac02c42724053a0967fc4e0";
+      "ghcr.io/advplyr/audiobookshelf@sha256:1fb9b6f67af04348111a2c25a34d77217720d8b0c17539e56689a39b11cd81e8";
     "latest" =
       "ghcr.io/advplyr/audiobookshelf@sha256:60064c23f32fd9099fd39e82c5132c51701d1221135bbca04cd099b589e1edc3";
     "v3" =
-      "ghcr.io/advplyr/audiobookshelf@sha256:692faeacbb1ee389349e970cf003c6cb3db105845c7ebd162abd6ac9eea1f208";
+      "ghcr.io/advplyr/audiobookshelf@sha256:f6cebe755827bd8725937827c5dfccc7706e0666559c5a7dabda51652a8869a7";
   };
   "ghcr.io/flaresolverr/flaresolverr" = {
     "latest" =
@@ -22,17 +22,17 @@
   };
   "ghcr.io/hotio/bazarr" = {
     "latest" =
-      "ghcr.io/hotio/bazarr@sha256:f2ded23c9789cf1b3a3ecda1e52c5c9bcf231e39cc57ae2e36ccc1d060d2b783";
+      "ghcr.io/hotio/bazarr@sha256:45e7ce03b4d5ade5b619b966a9bc6fbbb42788db88de380c1dbb5ba43184b2b2";
     "nightly" =
-      "ghcr.io/hotio/bazarr@sha256:5b1313f819eef4a6939a3df1eb3ff7f7ba7211d41ceb41c8fbfbd4734f3eae90";
+      "ghcr.io/hotio/bazarr@sha256:d44493fc2a00322aa630b485bbf8a942a2c1bd5b1ddfb603be8badea48eec441";
     "release" =
-      "ghcr.io/hotio/bazarr@sha256:f2ded23c9789cf1b3a3ecda1e52c5c9bcf231e39cc57ae2e36ccc1d060d2b783";
+      "ghcr.io/hotio/bazarr@sha256:45e7ce03b4d5ade5b619b966a9bc6fbbb42788db88de380c1dbb5ba43184b2b2";
     "release-v1" =
-      "ghcr.io/hotio/bazarr@sha256:f2ded23c9789cf1b3a3ecda1e52c5c9bcf231e39cc57ae2e36ccc1d060d2b783";
+      "ghcr.io/hotio/bazarr@sha256:45e7ce03b4d5ade5b619b966a9bc6fbbb42788db88de380c1dbb5ba43184b2b2";
     "release-v1.5" =
       "ghcr.io/hotio/bazarr@sha256:8db8bd2ff0ad23ca111873a5a5be312edf448e74536a5472a0ab02ff36408f76";
     "release-v1.6" =
-      "ghcr.io/hotio/bazarr@sha256:f2ded23c9789cf1b3a3ecda1e52c5c9bcf231e39cc57ae2e36ccc1d060d2b783";
+      "ghcr.io/hotio/bazarr@sha256:45e7ce03b4d5ade5b619b966a9bc6fbbb42788db88de380c1dbb5ba43184b2b2";
   };
   "ghcr.io/hotio/jellyfin" = {
     "latest" =
@@ -48,73 +48,73 @@
   };
   "ghcr.io/hotio/lidarr" = {
     "latest" =
-      "ghcr.io/hotio/lidarr@sha256:a9bdd2504ac3be972055f12192c7043420f4bbd1568b951ae3e154682fc0cfb0";
+      "ghcr.io/hotio/lidarr@sha256:612aedbf113972f65c60f632fd17f1ecefecf1bc5a3aa015cda4738dc20e2644";
     "nightly" =
-      "ghcr.io/hotio/lidarr@sha256:7271275af7e7b50b82b652dab4d9381e0502f33b324f34cccf97e5ac68604e55";
+      "ghcr.io/hotio/lidarr@sha256:8050bbb7714d1c7ffeee0deb93f68918978f18a2995c6e05a723e2a3e8055e86";
     "pr-plugins" =
       "ghcr.io/hotio/lidarr@sha256:ae0b3b14769fdfeb73fe5d9e61ebcda04edf202244bcbd6323d2fe1381154f57";
     "release" =
-      "ghcr.io/hotio/lidarr@sha256:a9bdd2504ac3be972055f12192c7043420f4bbd1568b951ae3e154682fc0cfb0";
+      "ghcr.io/hotio/lidarr@sha256:612aedbf113972f65c60f632fd17f1ecefecf1bc5a3aa015cda4738dc20e2644";
     "testing" =
-      "ghcr.io/hotio/lidarr@sha256:da76b205ed36adfccf145ed1e55339083817204d89553c3dd2ef94768d075488";
+      "ghcr.io/hotio/lidarr@sha256:5208e57529670b85bc074b0386778ac8d169ca2ba26edca9aaa206a5441103bf";
   };
   "ghcr.io/hotio/prowlarr" = {
     "latest" =
-      "ghcr.io/hotio/prowlarr@sha256:862d1bd93b7a8bc1ceaa63dccc01c4eaa27c7e32a3824f94be2c240d4ef523ae";
+      "ghcr.io/hotio/prowlarr@sha256:190985b11039b62dfb22d20acd012bedf7aa0a2bbf363e58c3bd570b55c17442";
     "nightly" =
-      "ghcr.io/hotio/prowlarr@sha256:d5bf2c5a281d73df0a3c8e9568df2cd83196f1280006ba9b4b6185ee52ce22e9";
+      "ghcr.io/hotio/prowlarr@sha256:a9d483facdcc0b86591151f0980fe7aa061892f9cc526a0a8677c7919c08e627";
     "release" =
-      "ghcr.io/hotio/prowlarr@sha256:862d1bd93b7a8bc1ceaa63dccc01c4eaa27c7e32a3824f94be2c240d4ef523ae";
+      "ghcr.io/hotio/prowlarr@sha256:190985b11039b62dfb22d20acd012bedf7aa0a2bbf363e58c3bd570b55c17442";
     "testing" =
-      "ghcr.io/hotio/prowlarr@sha256:53216e123e74fe0b88bebb491a3f7738bde8242b866783ac32127bf9a6efc2bf";
+      "ghcr.io/hotio/prowlarr@sha256:4a5cdc76a834f0f83fde690d8c757dc7d570aa08eb41b185a7eb34c89fde2223";
   };
   "ghcr.io/hotio/qbittorrent" = {
     "latest" =
-      "ghcr.io/hotio/qbittorrent@sha256:7148aa46b83ed24fdd57551d2d7e2315822bd3bd3c1dfff26bd26f8214f35a0f";
+      "ghcr.io/hotio/qbittorrent@sha256:3fd8383bff259c2de092a7a6472f17ca84c9eda92da55539ef7c66946ea07bd0";
     "release" =
-      "ghcr.io/hotio/qbittorrent@sha256:7148aa46b83ed24fdd57551d2d7e2315822bd3bd3c1dfff26bd26f8214f35a0f";
+      "ghcr.io/hotio/qbittorrent@sha256:3fd8383bff259c2de092a7a6472f17ca84c9eda92da55539ef7c66946ea07bd0";
     "release-v5" =
-      "ghcr.io/hotio/qbittorrent@sha256:7148aa46b83ed24fdd57551d2d7e2315822bd3bd3c1dfff26bd26f8214f35a0f";
+      "ghcr.io/hotio/qbittorrent@sha256:3fd8383bff259c2de092a7a6472f17ca84c9eda92da55539ef7c66946ea07bd0";
     "release-v5.1" =
       "ghcr.io/hotio/qbittorrent@sha256:a3511925843f3e625ba67a12c36cfaf89762fecc47b6ee064731344d3eef5bdc";
     "release-v5.2" =
       "ghcr.io/hotio/qbittorrent@sha256:2d8325e9905ca7f642b814037193b2f67ac7b609f5b9fb2972057d5527913f33";
     "release-v5.3" =
-      "ghcr.io/hotio/qbittorrent@sha256:7148aa46b83ed24fdd57551d2d7e2315822bd3bd3c1dfff26bd26f8214f35a0f";
+      "ghcr.io/hotio/qbittorrent@sha256:3fd8383bff259c2de092a7a6472f17ca84c9eda92da55539ef7c66946ea07bd0";
   };
   "ghcr.io/hotio/radarr" = {
     "latest" =
-      "ghcr.io/hotio/radarr@sha256:a7aae64feb5e19d73b0e861e48b09c3ac9fac8fb17bd76a58fae4e0367b00865";
+      "ghcr.io/hotio/radarr@sha256:00e3c14f08aaec9aa56566a8a6e2c142f7573ba3adda7f1593ff6d7619ca4858";
     "nightly" =
-      "ghcr.io/hotio/radarr@sha256:f9f6784622abccf6cadea1e6c3bcdfbdfc07f06d1e08de9f428a273028386b24";
+      "ghcr.io/hotio/radarr@sha256:b9689c7e3f700330ae3c38c5fde544ff31c0e547b64ca6c6d3d8bf5aeea1193b";
     "release" =
-      "ghcr.io/hotio/radarr@sha256:a7aae64feb5e19d73b0e861e48b09c3ac9fac8fb17bd76a58fae4e0367b00865";
+      "ghcr.io/hotio/radarr@sha256:00e3c14f08aaec9aa56566a8a6e2c142f7573ba3adda7f1593ff6d7619ca4858";
     "testing" =
-      "ghcr.io/hotio/radarr@sha256:9df782cdab3b848e0b97182684016b7d1ba3117d1a901382986012fae34f1f5f";
+      "ghcr.io/hotio/radarr@sha256:171b3e9f8ba8ec2ff48bb28fe3e69fa88d88cf66d99a334c8e51c281ec665027";
   };
   "ghcr.io/hotio/slskd" = {
     "latest" =
-      "ghcr.io/hotio/slskd@sha256:6e45782b35cb4c68207bf139efc615278c754d1df81cefc4f7756194bb94d38b";
+      "ghcr.io/hotio/slskd@sha256:99701246f9638cc60813d4ae1e9aa2a149edab26821fe2b8a18447bdf0e2338f";
     "nightly" =
-      "ghcr.io/hotio/slskd@sha256:50f7165bbbf9fc4c38eb885ccba5e4741e551d5c1abc92089d6a60f45823f787";
+      "ghcr.io/hotio/slskd@sha256:c4df4ecfa23f7db389f5404095af6b722fe726da71388850cd487e2ebf4a66a1";
     "release" =
-      "ghcr.io/hotio/slskd@sha256:6e45782b35cb4c68207bf139efc615278c754d1df81cefc4f7756194bb94d38b";
+      "ghcr.io/hotio/slskd@sha256:99701246f9638cc60813d4ae1e9aa2a149edab26821fe2b8a18447bdf0e2338f";
     "release-v0" =
-      "ghcr.io/hotio/slskd@sha256:6e45782b35cb4c68207bf139efc615278c754d1df81cefc4f7756194bb94d38b";
+      "ghcr.io/hotio/slskd@sha256:99701246f9638cc60813d4ae1e9aa2a149edab26821fe2b8a18447bdf0e2338f";
     "release-v0.24" =
       "ghcr.io/hotio/slskd@sha256:780076417574e1eb30f6cb5dba5aafecc5ea35e8df77ecd6822fa6181ecf5938";
     "release-v0.25" =
       "ghcr.io/hotio/slskd@sha256:7d58a3af3c2114ad1ee3488bfa9f91062db48c5d027fad5e2d4159e6d439a8a5";
     "release-v0.26" =
-      "ghcr.io/hotio/slskd@sha256:6e45782b35cb4c68207bf139efc615278c754d1df81cefc4f7756194bb94d38b";
+      "ghcr.io/hotio/slskd@sha256:99701246f9638cc60813d4ae1e9aa2a149edab26821fe2b8a18447bdf0e2338f";
   };
   "ghcr.io/hotio/sonarr" = {
     "latest" =
-      "ghcr.io/hotio/sonarr@sha256:b983e6ef28c03e31024ac81517163dc1b13652ee6e0c454a2e12dd2940aa6f13";
+      "ghcr.io/hotio/sonarr@sha256:f52d44ca5aced86a0d35d892748f74ff83a55c752057237781d90c73ed234515";
     "nightly" =
-      "ghcr.io/hotio/sonarr@sha256:d809e0353c7390a66126dd9e6e1c255368d7e82d99a79cbd3d7cd36a80eb8f97";
+      "ghcr.io/hotio/sonarr@sha256:4cea2c6346c24e7e6330be9088912a6c1739607a4b36d2b9755ce1b64a499114";
     "release" =
-      "ghcr.io/hotio/sonarr@sha256:b983e6ef28c03e31024ac81517163dc1b13652ee6e0c454a2e12dd2940aa6f13";
+      "ghcr.io/hotio/sonarr@sha256:f52d44ca5aced86a0d35d892748f74ff83a55c752057237781d90c73ed234515";
     "v4" =
       "ghcr.io/hotio/sonarr@sha256:68988025f4ffc41dc90fd6d7efa4ab888eecfbb6c87a4a9fd9905cda2ccbc5f2";
   };
