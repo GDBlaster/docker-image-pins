@@ -24,7 +24,7 @@
     "latest" =
       "ghcr.io/hotio/bazarr@sha256:984cf287084f4878bd4e4f7bb80859f3ddff960c25194b17f55a133b14fc49f3";
     "nightly" =
-      "ghcr.io/hotio/bazarr@sha256:7678dad516e5dd891b699270dcd8e5363403592fe1ee1373d8cf8ed81c469189";
+      "ghcr.io/hotio/bazarr@sha256:31939d5c6d2da0ae93ad2353aa2a976a4d99274ec21a2b8a99abf620423d524d";
     "release" =
       "ghcr.io/hotio/bazarr@sha256:984cf287084f4878bd4e4f7bb80859f3ddff960c25194b17f55a133b14fc49f3";
     "release-v1" =
@@ -36,11 +36,11 @@
   };
   "ghcr.io/hotio/jellyfin" = {
     "latest" =
-      "ghcr.io/hotio/jellyfin@sha256:1473b5ebda5e5e756b21ee5f0785ab50d539ff0063eba5c9ba9b8b6d27e62a9f";
+      "ghcr.io/hotio/jellyfin@sha256:d19c89c17c97a598568a2cd104c5715249d7f5ed661ca64e2d1e0b021fc73101";
     "nightly" =
-      "ghcr.io/hotio/jellyfin@sha256:cd7be8fcc45842193afd6e015ff44018664717feab8aa150f96551572e983a3e";
+      "ghcr.io/hotio/jellyfin@sha256:e9ea9e1d03b98369891cafca421eff33dd45f8d197834f54548f609136756fd8";
     "release" =
-      "ghcr.io/hotio/jellyfin@sha256:1473b5ebda5e5e756b21ee5f0785ab50d539ff0063eba5c9ba9b8b6d27e62a9f";
+      "ghcr.io/hotio/jellyfin@sha256:d19c89c17c97a598568a2cd104c5715249d7f5ed661ca64e2d1e0b021fc73101";
     "release-v10" =
       "ghcr.io/hotio/jellyfin@sha256:6bb8b5f815aef0871252445ceaaa4f21ac0dd2bdc05a6f29ce766a9314d3de76";
     "release-v10.11" =
@@ -120,31 +120,31 @@
   };
   "ghcr.io/itzg/minecraft-server" = {
     "java8" =
-      "ghcr.io/itzg/minecraft-server@sha256:1a51a35b5dba5f82f900fa334a5c9b390ee025536ea867b1c2ac7bfe24779290";
+      "ghcr.io/itzg/minecraft-server@sha256:6d1f932ced0afa6d48bc62e4a48eb863939c5a52c10c624c66c00639d99dc6f0";
     "java8-alpine" =
       "ghcr.io/itzg/minecraft-server@sha256:a915facec1b33519287c334f5e8af6fe59e2c92012270f8762bb97f8bda7d57b";
     "java8-graalvm-ce" =
       "ghcr.io/itzg/minecraft-server@sha256:e32cb28f7b4461d0dde930ea9664f613f43248409f13ebf8f569ef6369f43e4a";
     "java8-jdk" =
-      "ghcr.io/itzg/minecraft-server@sha256:0573dc204e760bc4ab95f69c10e68b2c9a9b4ad280f9d87c206024dd16ae0cb2";
+      "ghcr.io/itzg/minecraft-server@sha256:8660d07928756280b7a13b5db834c13d98489976ba3e736f4bdeb7444fbe0852";
     "java8-multiarch" =
-      "ghcr.io/itzg/minecraft-server@sha256:1a51a35b5dba5f82f900fa334a5c9b390ee025536ea867b1c2ac7bfe24779290";
+      "ghcr.io/itzg/minecraft-server@sha256:6d1f932ced0afa6d48bc62e4a48eb863939c5a52c10c624c66c00639d99dc6f0";
     "java8-openj9" =
       "ghcr.io/itzg/minecraft-server@sha256:a4f08f7389ab6177f7fef715d14bbdd1a1b33e0dfaf3f55a758553d9120a45f2";
     "java11" =
-      "ghcr.io/itzg/minecraft-server@sha256:863b7e7b50e287f9bc3a1d3d94a3ab84e37c9e9ef705bb82327d0123b60f9c66";
+      "ghcr.io/itzg/minecraft-server@sha256:7608c7c65896227dd4fa4e3b5445cee17074dd5dd448d98772e1049dc4f521ef";
     "java11-jdk" =
       "ghcr.io/itzg/minecraft-server@sha256:c4e9e78027e10b9993732c79e0aa2a7c4bc089445ef2edde7e91442d5bf4283d";
     "java11-openj9" =
       "ghcr.io/itzg/minecraft-server@sha256:a5bf17aa9f8ed921cfa5092aaf5e7af152eceb73f9338fb25c0b62b478685f84";
     "java16" =
-      "ghcr.io/itzg/minecraft-server@sha256:8ce327b7e99980c39e46421d039a20e35f68cd1974ed575173a1afe5a9defdd2";
+      "ghcr.io/itzg/minecraft-server@sha256:64a63c37ce93c84cd824583b23f43cd53a5a993e0b451d7d3b125c9046ea704f";
     "java17" =
-      "ghcr.io/itzg/minecraft-server@sha256:6e2b2feac37cc5e0f7859775a41d9c84169bfc231a1600ea471095f00f270736";
+      "ghcr.io/itzg/minecraft-server@sha256:6c07c493382cbf3b4a4c9da389296b93dc97c9d5014fd7f204e3e67123d9915b";
     "java17-alpine" =
       "ghcr.io/itzg/minecraft-server@sha256:9e62c88c4785bc37538a2a9e28bbe21c04d4fab5df4163171556636c3f2db075";
     "java17-graalvm" =
-      "ghcr.io/itzg/minecraft-server@sha256:5f8e68ae38d7ad8b52c2eeef36b38f5c32014791eb9980a98eda9a322a50c991";
+      "ghcr.io/itzg/minecraft-server@sha256:4f8a85324a456941d86491c619c8fe0ce86b7cb413b76b273cef11b16bd027be";
     "java17-graalvm-ce" =
       "ghcr.io/itzg/minecraft-server@sha256:2ce5126ec789b762e003d5cc99231bf5496e4b946e87e4a6be2c67ce50d270c0";
     "java17-jdk" =
@@ -160,13 +160,13 @@
     "java20-graalvm" =
       "ghcr.io/itzg/minecraft-server@sha256:a39b756a708a5be0b85bcab235b61993c2f6d46d8e52d99e82d7b3a46ef2aa60";
     "java21" =
-      "ghcr.io/itzg/minecraft-server@sha256:864eb95f9697ff7a4534644d9d4583d2e4615d097936c2cb58f08e19940a675c";
+      "ghcr.io/itzg/minecraft-server@sha256:9098b22a758b6d89a291211dc03e9708760ce2c746c57c03195dfc5bbff85160";
     "java21-alpine" =
-      "ghcr.io/itzg/minecraft-server@sha256:541b6c226f3c1ed743c40ca90b4586ad256f33cbdec6b4e916bf65a8e7f5ba06";
+      "ghcr.io/itzg/minecraft-server@sha256:32dcae4964c02cf1dc1a73ae6fda7dc121f31defaaed669e990c46a8d19b3d08";
     "java21-graalvm" =
-      "ghcr.io/itzg/minecraft-server@sha256:1ab0e55f226462211f80bd01ef334ca1737042df8fc2342efe92ab917e5c3689";
+      "ghcr.io/itzg/minecraft-server@sha256:e540f2a1bd916a600b070fa399a5e78e4449033f13fcf80d17a0feab8eb35c8c";
     "java21-jdk" =
-      "ghcr.io/itzg/minecraft-server@sha256:1765f20be526ec7298f5effe0c024fa3e9d25929fbbd15e7ef2e8fa0989889d1";
+      "ghcr.io/itzg/minecraft-server@sha256:91ac86c140806363f5fd8ee71230d20f792d4338bb05388e1831f5171a2874f0";
     "java23" =
       "ghcr.io/itzg/minecraft-server@sha256:135f87cf26423ff9a7c191b7b5a4e36bee1f6f4fa8fe36fba952e7a04b59be7e";
     "java23-graalvm" =
@@ -176,15 +176,15 @@
     "java24-graalvm" =
       "ghcr.io/itzg/minecraft-server@sha256:b306c76c32a9dab84862f842fc068d963a471dd71acafb97d56a9cf7bc57a541";
     "java25" =
-      "ghcr.io/itzg/minecraft-server@sha256:718d0640fe134bd412a8accbe3fc6dfa5e296655e7fda2694d635d7f7a51c5df";
+      "ghcr.io/itzg/minecraft-server@sha256:045e9d2cf555c0b1d06eec8b9e5831886f3f711403ca89367dd8c910644abbe4";
     "java25-alpine" =
-      "ghcr.io/itzg/minecraft-server@sha256:6cfad7d54a49a2c352266b344a3b6bc66409d0a72c5cf4b4afbfa444c50df58f";
+      "ghcr.io/itzg/minecraft-server@sha256:bbad7c24a475fad9df02d6c1dbb694850d7b4def86a0fbd76ff660428260f37e";
     "java25-graalvm" =
-      "ghcr.io/itzg/minecraft-server@sha256:7691e2193f2163545f7a3d7aa9cc7fdba5c1a44cbca57146aa95409e74d71dab";
+      "ghcr.io/itzg/minecraft-server@sha256:2641deb9d8d5eefc14509c613aea4728bfe4b2374673d4386d2c0a0236e16404";
     "java25-jdk" =
-      "ghcr.io/itzg/minecraft-server@sha256:329fe7746a658603d4e56053b5021729ee5ab28866a9b9188606832072be7e90";
+      "ghcr.io/itzg/minecraft-server@sha256:0fe9b7f96468c85ba5d5fe70c026522cf99a66a8cf196c64159edaf13e0b1f69";
     "latest" =
-      "ghcr.io/itzg/minecraft-server@sha256:718d0640fe134bd412a8accbe3fc6dfa5e296655e7fda2694d635d7f7a51c5df";
+      "ghcr.io/itzg/minecraft-server@sha256:045e9d2cf555c0b1d06eec8b9e5831886f3f711403ca89367dd8c910644abbe4";
     "stable" =
       "ghcr.io/itzg/minecraft-server@sha256:a24eddcd8030a3d1debf24ab0a569203838481abf77bcf8225c9ee4254b066b1";
   };
